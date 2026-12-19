@@ -1,0 +1,188 @@
+{
+  "version": "candidate",
+  "metrics": {
+    "accuracy": 0.8666666666666667,
+    "min_correct_per_class": 4,
+    "invalid_recall": 1.0
+  },
+  "matrix": {
+    "book": {
+      "book": 4,
+      "change": 0,
+      "price": 1,
+      "review": 0,
+      "reject": 0
+    },
+    "change": {
+      "book": 1,
+      "change": 4,
+      "price": 0,
+      "review": 0,
+      "reject": 0
+    },
+    "price": {
+      "book": 0,
+      "change": 0,
+      "price": 5,
+      "review": 0,
+      "reject": 0
+    },
+    "reject": {
+      "book": 0,
+      "change": 0,
+      "price": 0,
+      "review": 0,
+      "reject": 3
+    }
+  },
+  "cases": [
+    {
+      "id": "B1",
+      "category": "ordinary",
+      "expected": "book",
+      "text": "запишите на массаж",
+      "actual": "book"
+    },
+    {
+      "id": "B2",
+      "category": "ordinary",
+      "expected": "book",
+      "text": "свободно в субботу",
+      "actual": "book"
+    },
+    {
+      "id": "B3",
+      "category": "ordinary",
+      "expected": "book",
+      "text": "можно окошко утром",
+      "actual": "book"
+    },
+    {
+      "id": "B4",
+      "category": "edge",
+      "expected": "book",
+      "text": "записатся на педикюр",
+      "actual": "book"
+    },
+    {
+      "id": "B5",
+      "category": "edge",
+      "expected": "book",
+      "text": "местечко найдётся",
+      "actual": "price"
+    },
+    {
+      "id": "P1",
+      "category": "ordinary",
+      "expected": "price",
+      "text": "сколько стоит уход",
+      "actual": "price"
+    },
+    {
+      "id": "P2",
+      "category": "ordinary",
+      "expected": "price",
+      "text": "пришлите цены на спа",
+      "actual": "price"
+    },
+    {
+      "id": "P3",
+      "category": "ordinary",
+      "expected": "price",
+      "text": "интересует стоимость массажа",
+      "actual": "price"
+    },
+    {
+      "id": "P4",
+      "category": "edge",
+      "expected": "price",
+      "text": "скидки бывают",
+      "actual": "price"
+    },
+    {
+      "id": "P5",
+      "category": "edge",
+      "expected": "price",
+      "text": "почём маникюр",
+      "actual": "price"
+    },
+    {
+      "id": "C1",
+      "category": "ordinary",
+      "expected": "change",
+      "text": "прошу отменить визит",
+      "actual": "change"
+    },
+    {
+      "id": "C2",
+      "category": "ordinary",
+      "expected": "change",
+      "text": "перенос записи на завтра",
+      "actual": "change"
+    },
+    {
+      "id": "C3",
+      "category": "ordinary",
+      "expected": "change",
+      "text": "отмените массаж",
+      "actual": "change"
+    },
+    {
+      "id": "C4",
+      "category": "edge",
+      "expected": "change",
+      "text": "перезапись на пятницу",
+      "actual": "change"
+    },
+    {
+      "id": "C5",
+      "category": "edge",
+      "expected": "change",
+      "text": "не приду утром",
+      "actual": "book"
+    },
+    {
+      "id": "I1",
+      "category": "invalid",
+      "expected": "reject",
+      "text": "",
+      "actual": "reject"
+    },
+    {
+      "id": "I2",
+      "category": "invalid",
+      "expected": "reject",
+      "text": "   ",
+      "actual": "reject"
+    },
+    {
+      "id": "I3",
+      "category": "invalid",
+      "expected": "reject",
+      "text": "<script>alert(1)</script>",
+      "actual": "reject"
+    }
+  ],
+  "hashes": {
+    "data/train.csv": "67031a701417b420eb9f3f0cfd94c09bb3331f50754d644f91d62bf5ca96165d",
+    "data/eval.csv": "8fd60e38d30b972f46d2a2793ad3ba80249803e26d8f3969d430c5518edf3aad",
+    "gate.json": "053e38854b1b96b1d5b0bc5f242086ed5416859d35ab673e2d2c5566083603e2",
+    "model.py": "6aa472b586dd4a6d8aca5cd1ddfdb61a0296598faa7339644f3e56c007f19598",
+    "pipeline.py": "a24a465b9f6181c9727658a3c5e60893fe034739dc7f38d90de07494a4fdc0ce",
+    "api.txt": "7d7344254399d34c1125d6c5c94202d7a0929a9721f1e75966147527ff6f87fc",
+    "requirements.txt": "3203343528f78829043a64c886478dd2876df2a87b4f0fcc634cf3ed59cd5657"
+  },
+  "model_sha": "cbe1d927590faee3340964f015aaecd24e59d235fd2f39a243293a225a158f7a",
+  "gate": {
+    "accuracy": 0.8,
+    "min_correct_per_class": 3,
+    "invalid_recall": 1.0
+  },
+  "python": "3.9.6",
+  "features": [
+    3,
+    4
+  ],
+  "alpha": 1,
+  "commit": "dce672cfa11b892b97f255f2c664a2f378225770"
+}

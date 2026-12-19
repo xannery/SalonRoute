@@ -1,0 +1,19 @@
+id,category,expected,text
+B1,ordinary,book,запишите на массаж
+B2,ordinary,book,свободно в субботу
+B3,ordinary,book,можно окошко утром
+B4,edge,book,записатся на педикюр
+B5,edge,book,местечко найдётся
+P1,ordinary,price,сколько стоит уход
+P2,ordinary,price,пришлите цены на спа
+P3,ordinary,price,интересует стоимость массажа
+P4,edge,price,скидки бывают
+P5,edge,price,почём маникюр
+C1,ordinary,change,прошу отменить визит
+C2,ordinary,change,перенос записи на завтра
+C3,ordinary,change,отмените массаж
+C4,edge,change,перезапись на пятницу
+C5,edge,change,не приду утром
+I1,invalid,reject,
+I2,invalid,reject,"   "
+I3,invalid,reject,<script>alert(1)</script>

@@ -1,6 +1,6 @@
 # Паспорт SalonRoute 1.0
 
-Локальный Git-репозиторий SalonRoute, код эксперимента 8cfd205, данные 3be4194. Удалённая ссылка пока не назначена. Путь В, сортировка обращений для администратора салона. Данные и пороги v1 зафиксированы до обучения. Отчёты artifacts/*.json содержат commit, SHA-256, параметры, матрицы ошибок и все предсказания. Ядро проверено на Python 3.9.6, выпуск на Python 3.11.15, зависимости в api.txt, requirements.txt и setup.sh.
+[Репозиторий SalonRoute](https://github.com/xannery/SalonRoute), код эксперимента 8cfd205, данные 3be4194. Путь В, сортировка обращений для администратора салона. Данные и пороги v1 зафиксированы до обучения. Отчёты artifacts/*.json содержат commit, SHA-256, параметры, матрицы ошибок и все предсказания. Ядро проверено на Python 3.9.6, выпуск на Python 3.11.15, зависимости в api.txt, requirements.txt и setup.sh.
 
 ## Решение о выпуске
 
@@ -26,4 +26,4 @@ Airflow 2.10.5, salon_release, 19.12.2026 UTC. Цепочка prepare → evalua
 
 Docker Desktop, salonroute:1.0. После добавления ожидания /health успешно выполнен переход с [candidate](artifacts/docker-candidate.json) на [stable](artifacts/docker-stable.json). Для каждой версии прошли /health, /version, три категории и отказ 422 для пустого текста. Из 12 запросов ни одного 5xx. Среднее время самого прогноза составило 0,078 и 0,075 мс соответственно. Это проверка работоспособности, для оценки нагрузки нужны более длинные серии.
 
-Релиз v1.0.0. В чистом клоне с готовыми окружениями прошли verify.sh и airflow.sh. Шаги workflow проверены локально. Удалённый запуск GitHub Actions и передача преподавателю пока не подтверждены.
+Релиз v1.0.0. В чистом клоне с готовыми окружениями прошли verify.sh и airflow.sh. GitHub Actions успешно проверил коммит 4d3c7d3 в [main](https://github.com/xannery/SalonRoute/actions/runs/50483652665) и по [тегу v1.0.0](https://github.com/xannery/SalonRoute/actions/runs/50483658666). У раннего тега [model-v1](https://github.com/xannery/SalonRoute/actions/runs/50483658524) проверка завершилась ошибкой. Для воспроизведения используйте v1.0.0.

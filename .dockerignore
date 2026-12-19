@@ -2,4 +2,6 @@
 !api.txt
 !app.py
 !model.py
+!runtime/
+!runtime/releases/
 !runtime/releases/*.json

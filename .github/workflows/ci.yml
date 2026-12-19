@@ -1,0 +1,13 @@
+name: SalonRoute
+on: [push, pull_request]
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r api.txt httpx==0.28.1 pytest==8.3.5
+      - run: bash verify.sh
+      - run: bash container.sh

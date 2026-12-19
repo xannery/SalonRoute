@@ -1,0 +1,9 @@
+{
+  "requests": 20,
+  "predict": 18,
+  "errors_422": 3,
+  "errors_5xx": 0,
+  "predict_p95_ms": 0.7283,
+  "mean_inference_ms": 0.01351,
+  "max_chars": 28
+}

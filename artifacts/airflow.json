@@ -1,0 +1,64 @@
+[
+  {
+    "dag": "manual__2026-12-19T11:43:02+00:00",
+    "tasks": {
+      "evaluate": "success",
+      "prepare": "success",
+      "publish": "success",
+      "validate": "success"
+    },
+    "state": "success",
+    "model": "stable",
+    "run": "7b441b763260422c8d911ffe4925cafb",
+    "experiment": "1",
+    "sha": "6a5bbe791dbb5c7d01a031c9fb8abd0b6479e8345d9aca7dd99de441efcfdba1",
+    "registry": 1,
+    "matching_predictions": 15
+  },
+  {
+    "dag": "manual__2026-12-19T11:43:07+00:00",
+    "tasks": {
+      "evaluate": "success",
+      "prepare": "success",
+      "publish": "upstream_failed",
+      "validate": "failed"
+    },
+    "state": "failed",
+    "model": "baseline",
+    "run": "40ceef99cd9e4a8084ea66252754be38",
+    "experiment": "1",
+    "sha": "0f84b268472fbacb840d2de88249ded0d88bff2b5c31986dd0b2bab10bf46643"
+  },
+  {
+    "dag": "manual__2026-12-19T11:43:10+00:00",
+    "tasks": {
+      "evaluate": "success",
+      "prepare": "success",
+      "publish": "success",
+      "validate": "success"
+    },
+    "state": "success",
+    "model": "candidate",
+    "run": "aafb2475b6534c77acf87dcd46d19069",
+    "experiment": "1",
+    "sha": "cbe1d927590faee3340964f015aaecd24e59d235fd2f39a243293a225a158f7a",
+    "registry": 2,
+    "matching_predictions": 15
+  },
+  {
+    "dag": "manual__2026-12-19T11:43:14+00:00",
+    "tasks": {
+      "evaluate": "success",
+      "prepare": "success",
+      "publish": "success",
+      "validate": "success"
+    },
+    "state": "success",
+    "model": "candidate",
+    "run": "564fd116824d409288cc05bf3fb31c05",
+    "experiment": "1",
+    "sha": "cbe1d927590faee3340964f015aaecd24e59d235fd2f39a243293a225a158f7a",
+    "registry": 3,
+    "matching_predictions": 15
+  }
+]

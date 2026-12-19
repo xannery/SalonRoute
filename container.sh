@@ -9,3 +9,4 @@ for version in candidate stable; do
   docker rm -f "$id"
   trap - EXIT
 done
+echo "OK: candidate + stable"

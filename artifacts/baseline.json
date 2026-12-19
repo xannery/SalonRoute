@@ -170,7 +170,7 @@
     "model.py": "6aa472b586dd4a6d8aca5cd1ddfdb61a0296598faa7339644f3e56c007f19598",
     "pipeline.py": "a24a465b9f6181c9727658a3c5e60893fe034739dc7f38d90de07494a4fdc0ce",
     "api.txt": "7d7344254399d34c1125d6c5c94202d7a0929a9721f1e75966147527ff6f87fc",
-    "requirements.txt": "3203343528f78829043a64c886478dd2876df2a87b4f0fcc634cf3ed59cd5657"
+    "requirements.txt": "757a0df1fbb9b7fd4598c38d05ae2142485a0ff567e5719e25950fb2a8fc19b4"
   },
   "model_sha": "0f84b268472fbacb840d2de88249ded0d88bff2b5c31986dd0b2bab10bf46643",
   "gate": {
@@ -178,8 +178,9 @@
     "min_correct_per_class": 3,
     "invalid_recall": 1.0
   },
-  "python": "3.9.6",
+  "python": "3.11.15",
   "features": [],
   "alpha": 1,
-  "commit": "dce672cfa11b892b97f255f2c664a2f378225770"
+  "commit": "8cfd2050cf373fbd9834b96da1c76cbca64df38f",
+  "run_id": "40ceef99cd9e4a8084ea66252754be38"
 }

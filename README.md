@@ -58,3 +58,9 @@ container.sh собирает образ, последовательно про�
 После airflow.sh модуль evidence.py читает состояния задач из SQLite, находит соответствующие MLflow runs, загружает модели из Registry и проверяет совпадение прогнозов на 15 валидных фразах. Результат записывается в runtime/audit. Повторный запуск создаёт новые ID, исходные свидетельства остаются в artifacts. Для просмотра измерений выполните `python monitor.py artifacts/requests.jsonl` или после Docker `python monitor.py runtime/candidate.jsonl`.
 
 При ошибке FallbackAsyncAdaptedQueuePool заново выполните bash setup.sh с зафиксированными версиями SQLAlchemy и Alembic. Предупреждение о Graphviz касается только графического представления DAG. Список зависимостей задач доступен в начале runtime/airflow.log.
+
+После bash container.sh команда `python docker_report.py` проверяет логи обеих версий и обновляет artifacts/docker-*.json. При ошибке запуска проверьте runtime/candidate.stderr или runtime/stable.stderr.
+
+## Передача
+
+Для восстановления Git-репозитория из файла рядом с папкой проекта выполните `git clone SalonRoute.bundle SalonRoute-copy`, затем перейдите в SalonRoute-copy. Архив ZIP содержит исходники и отчёты для просмотра. Для воспроизведения с историей используйте bundle, поскольку pipeline.py запрашивает Git commit.
